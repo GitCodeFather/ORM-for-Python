@@ -1,0 +1,109 @@
+[
+    {
+        "model": "publisher",
+        "pk": 3,
+        "fields": {
+            "name": "Булгаков"
+        }
+    },
+    {
+        "model": "book",
+        "pk": 7,
+        "fields": {
+            "title": "Триумфальная арка",
+            "id_publisher": 1
+        }
+
+    },
+    {
+        "model": "book",
+        "pk": 8,
+        "fields": {
+            "title": "Собачье сердце",
+            "id_publisher": 3
+        }
+    },
+    {
+        "model": "book",
+        "pk": 9,
+        "fields": {
+            "title": "Белая гвардия",
+            "id_publisher": 3
+        }
+    },
+    {
+        "model": "stock",
+        "pk": 12,
+        "fields": {
+            "id_book": 7, 
+            "id_shop": 2,
+            "count": 49
+        }
+    },
+    {
+        "model": "stock",
+        "pk": 13,
+        "fields": {
+            "id_book": 7,
+            "id_shop": 1,
+            "count": 75
+        }
+    },
+    {
+        "model": "stock",
+        "pk": 14,
+        "fields": {
+            "id_book": 8,
+            "id_shop": 1,
+            "count": 34
+        }
+    },
+    {
+        "model": "stock",
+        "pk": 15,
+        "fields": {
+            "id_book": 8,
+            "id_shop": 3,
+            "count": 62
+        }
+    },
+    {
+        "model": "stock",
+        "pk": 16,
+        "fields": {
+            "id_book": 9,
+            "id_shop": 1,
+            "count": 42
+        }
+    },
+    {
+        "model": "stock",
+        "pk": 17,
+        "fields": {
+            "id_book": 9,
+            "id_shop": 2,
+            "count": 28
+        }
+    },
+    {
+        "model": "sale",
+        "pk": 10,
+        "fields": {
+            "price": 455.99,
+            "date_sale": "2026-04-26",
+            "id_stock": 12,
+            "count": 14
+        }
+
+    },
+    {
+        "model": "sale",
+        "pk": 11,
+        "fields": {
+            "price": 754.89,
+            "date_sale": "2026-05-14",
+            "id_stock": 13,
+            "count": 6
+        }
+    } 
+]
